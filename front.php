@@ -7,8 +7,8 @@ $request = Request::createFromGlobals();
 $response = new Response();
 
 $map = array(
-    '/hello' => __DIR__.'/hello.php',
-    '/bye'   => __DIR__.'/bye.php',
+    '/hello' => __DIR__.'/pages/hello.php',
+    '/bye'   => __DIR__.'/pages/bye.php',
 );
 
 $path = $request->getPathInfo();
